@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap');
+
+:root {
+  --paper: #fbfaf6;
+  --ink: #182f44;
+  --muted: #60707a;
+  --line: #dfe5df;
+  --line-strong: #b8c4bd;
+  --accent: #f2c84b;
+  --sea: #277e86;
+  --danger: #b6463c;
+  --display: 'Newsreader', 'Noto Sans SC', serif;
+  --sans: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  --mono: 'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--sans);
+  font-size: 16px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+#root {
+  min-height: 100svh;
+}
